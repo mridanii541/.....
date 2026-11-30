@@ -1,0 +1,9 @@
+task_id,title,category,priority,deadline,status,created_date
+1,Complete Python assignment,Study,High,2026-11-30,Completed,2026-11-27
+2,Prepare capstone report,Project,High,2026-12-02,In Progress,2026-11-28
+3,Revise mathematics,Study,Medium,2026-12-01,Pending,2026-11-29
+4,Organize desk,Personal,Low,2026-12-03,Completed,2026-11-28
+5,Practice coding problems,Study,High,2026-12-04,Pending,2026-11-29
+6,Workout session,Health,Medium,2026-11-29,Completed,2026-11-29
+7,Submit project outline,Project,High,2026-11-30,Pending,2026-11-28
+8,Read Python chapter,Study,Low,2026-12-05,In Progress,2026-11-29
